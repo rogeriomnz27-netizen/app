@@ -1,0 +1,22 @@
+{
+  "short_name": "NexusBooster",
+  "name": "Nexus Game Booster Overdrive",
+  "icons": [
+    {
+      "src": "https://picsum.photos/seed/nexus192/192/192",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://picsum.photos/seed/nexus512/512/512",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0a0a0c",
+  "display": "standalone",
+  "scope": "/",
+  "theme_color": "#06b6d4",
+  "description": "High performance game booster utility with Overdrive mode."
+}
